@@ -89,6 +89,7 @@ main::after {
     background: none;
     cursor: pointer;
     border-radius: 50%;
+    transition: transform 0.3s ease-in-out;
 }
 
 .buttons .btn img {
@@ -101,6 +102,10 @@ main::after {
     box-shadow: 0 0 10px #d9d9d9;
 }
 
+.btn:hover {
+    transform: translateY(-10px);
+    cursor:pointer;
+}
 
 @media(max-width: 769px) {
 
